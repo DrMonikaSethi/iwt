@@ -1,5 +1,5 @@
 PROFESSIONAL ACADEMIC PORTFOLIO — QUICK START
-nnnnnnn
+
 
 Files:
 - index.html: page structure and content
